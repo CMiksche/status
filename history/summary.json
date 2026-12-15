@@ -11,10 +11,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 246,
-    "timeDay": 243,
-    "timeWeek": 236,
-    "timeMonth": 245,
-    "timeYear": 241,
+    "timeDay": 268,
+    "timeWeek": 231,
+    "timeMonth": 242,
+    "timeYear": 242,
     "dailyMinutesDown": {}
   },
   {
@@ -29,9 +29,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 528,
-    "timeDay": 542,
-    "timeWeek": 477,
-    "timeMonth": 475,
+    "timeDay": 435,
+    "timeWeek": 482,
+    "timeMonth": 471,
     "timeYear": 523,
     "dailyMinutesDown": {}
   },
@@ -47,10 +47,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 443,
-    "timeDay": 492,
-    "timeWeek": 478,
-    "timeMonth": 466,
-    "timeYear": 441,
+    "timeDay": 493,
+    "timeWeek": 467,
+    "timeMonth": 462,
+    "timeYear": 442,
     "dailyMinutesDown": {
       "2026-04-09": 73
     }
@@ -67,10 +67,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.63%",
     "time": 4594,
-    "timeDay": 969,
-    "timeWeek": 1315,
-    "timeMonth": 2530,
-    "timeYear": 5771,
+    "timeDay": 1221,
+    "timeWeek": 1268,
+    "timeMonth": 2524,
+    "timeYear": 5772,
     "dailyMinutesDown": {
       "2025-12-31": 37,
       "2026-01-05": 30,
@@ -110,17 +110,17 @@
     "url": "$GROCY",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "grocy",
-    "status": "up",
-    "uptime": "99.48%",
-    "uptimeDay": "100.00%",
+    "status": "down",
+    "uptime": "99.49%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.36%",
     "uptimeYear": "98.86%",
-    "time": 7382,
-    "timeDay": 1810,
-    "timeWeek": 7657,
-    "timeMonth": 11184,
-    "timeYear": 8810,
+    "time": 7447,
+    "timeDay": 39503,
+    "timeWeek": 12922,
+    "timeMonth": 12339,
+    "timeYear": 8891,
     "dailyMinutesDown": {
       "2026-01-30": 34,
       "2026-04-09": 103,
@@ -167,7 +167,8 @@
       "2026-10-07": 406,
       "2026-10-08": 25,
       "2026-11-12": 249,
-      "2026-11-21": 281
+      "2026-11-21": 281,
+      "2026-12-15": 0
     }
   }
 ]
