@@ -12,8 +12,8 @@
     "uptimeYear": "100.00%",
     "time": 246,
     "timeDay": 426,
-    "timeWeek": 266,
-    "timeMonth": 247,
+    "timeWeek": 268,
+    "timeMonth": 250,
     "timeYear": 241,
     "dailyMinutesDown": {}
   },
@@ -30,8 +30,8 @@
     "uptimeYear": "100.00%",
     "time": 527,
     "timeDay": 355,
-    "timeWeek": 447,
-    "timeMonth": 465,
+    "timeWeek": 436,
+    "timeMonth": 464,
     "timeYear": 521,
     "dailyMinutesDown": {}
   },
@@ -48,8 +48,8 @@
     "uptimeYear": "99.99%",
     "time": 443,
     "timeDay": 474,
-    "timeWeek": 450,
-    "timeMonth": 450,
+    "timeWeek": 454,
+    "timeMonth": 452,
     "timeYear": 441,
     "dailyMinutesDown": {
       "2026-04-09": 73
@@ -68,9 +68,9 @@
     "uptimeYear": "99.63%",
     "time": 4599,
     "timeDay": 20932,
-    "timeWeek": 3728,
-    "timeMonth": 2499,
-    "timeYear": 5821,
+    "timeWeek": 4060,
+    "timeMonth": 2547,
+    "timeYear": 5832,
     "dailyMinutesDown": {
       "2025-12-31": 37,
       "2026-01-05": 30,
@@ -110,17 +110,17 @@
     "url": "$GROCY",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "grocy",
-    "status": "up",
+    "status": "down",
     "uptime": "99.45%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "91.00%",
     "uptimeMonth": "97.29%",
     "uptimeYear": "98.69%",
-    "time": 7460,
-    "timeDay": 22195,
-    "timeWeek": 8344,
-    "timeMonth": 11138,
-    "timeYear": 8915,
+    "time": 7524,
+    "timeDay": 30672,
+    "timeWeek": 12527,
+    "timeMonth": 12225,
+    "timeYear": 8994,
     "dailyMinutesDown": {
       "2026-01-30": 34,
       "2026-04-09": 103,
@@ -169,7 +169,8 @@
       "2026-11-12": 249,
       "2026-11-21": 281,
       "2026-12-16": 448,
-      "2026-12-15": 459
+      "2026-12-15": 459,
+      "2026-12-19": 0
     }
   }
 ]
